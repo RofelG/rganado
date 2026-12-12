@@ -1,5 +1,12 @@
 module.exports = [
   {
+    name: 'Bluff', href: 'https://bluff.rganado.com', type: 'WEB GAME',
+    description: 'A multiplayer bluffing game to play with friends online.',
+    image: '/img/projects/bluff.png', imageClass: 'project-image-bluff',
+    imageAlt: 'Bluff Party game homepage',
+    tags: ['Game', 'Multiplayer', 'Web'],
+  },
+  {
     name: 'Scratch', href: '/scratch/', type: 'WEB APP · NODE.JS',
     description: "A scratch card app for picking something to eat or do when you can't decide.",
     image: '/img/projects/scratch.png', imageClass: 'project-image-scratch',

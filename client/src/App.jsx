@@ -2,12 +2,13 @@ import { useEffect, useRef, useState } from 'react';
 import Navbar from './components/Navbar.jsx';
 import heroWebm from './assets/img/hero.webm';
 import heroMp4 from './assets/img/hero.mp4';
+import bluffImage from './assets/img/projects/bluff.png';
 import scratchImage from './assets/img/projects/scratch.png';
 import flowerImage from './assets/img/projects/flower.png';
 import sleevdImage from './assets/img/projects/sleevd.png';
 import './assets/css/style.css';
 
-const images = { '/img/projects/scratch.png': scratchImage, '/img/projects/flower.png': flowerImage, '/img/projects/sleevd.png': sleevdImage };
+const images = { '/img/projects/bluff.png': bluffImage, '/img/projects/scratch.png': scratchImage, '/img/projects/flower.png': flowerImage, '/img/projects/sleevd.png': sleevdImage };
 const skills = ['PHP', 'Laravel', 'JavaScript', 'HTML & SCSS', 'RESTful APIs', 'MySQL', 'Docker', 'Linux', 'NGINX', 'Jenkins', 'AWS', 'Git'];
 
 function useSpringCards(projects) {
