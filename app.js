@@ -21,7 +21,7 @@ function createApp({ tagId = process.env.GOOGLE_TAG_ID || '' } = {}) {
         "connect-src 'self' https://*.google-analytics.com",
         "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com",
         "font-src 'self' https://fonts.gstatic.com",
-        "img-src 'self' data: https:",
+        "img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com",
         "media-src 'self'",
       ].join('; '),
       'Permissions-Policy': 'camera=(), geolocation=(), microphone=()',
