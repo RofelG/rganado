@@ -9,6 +9,8 @@ describe('built React site', () => {
     expect(response.statusCode).toBe(200);
     expect(response.type).toMatch(/html/);
     expect(response.headers['content-security-policy']).toContain("default-src 'self'");
+    expect(response.headers['content-security-policy']).toContain("img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com");
+    expect(response.headers['content-security-policy']).not.toMatch(/img-src[^;]*\shttps:(?:;|$)/);
     expect(response.headers['permissions-policy']).toContain('camera=()');
     expect(response.headers['referrer-policy']).toBe('strict-origin-when-cross-origin');
     expect(response.headers['x-content-type-options']).toBe('nosniff');
