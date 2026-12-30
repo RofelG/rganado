@@ -24,7 +24,7 @@ Key Components:
 ### Styling
 - **Bootstrap:** Used for layout and standard UI components.
 - **Custom CSS:** For specialized styling and animations.
-- **Animations:** Custom scroll-based spring animations for card elements.
+- **Animations:** Custom scroll-based spring animations for card elements, IntersectionObserver-based scroll reveals (`client/src/hooks/useReveal.js`, driven by `[data-reveal]` attributes with optional `--d` stagger delays), hero entrance keyframes, and hover micro-interactions. All animations honor `prefers-reduced-motion`.
 
 ## Backend Design
 
